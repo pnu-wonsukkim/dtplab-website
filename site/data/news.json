@@ -2,13 +2,18 @@
   "news": [
     {
       "date": "2026.11",
+      "category": "award",
+      "text": "고은성, AI대학원 학생주도 연구프로젝트 대상 수상"
+    },
+    {
+      "date": "2026.11",
       "category": "publication",
       "text": "이창민, \"자항선 내 선박 블록의 배치 계획 최적화 기법 연구,\" SCIE-Q1 논문 출판"
     },
     {
       "date": "2026.09",
       "category": "award",
-      "text": "여채언, 옥소미 - 학부 졸업과제 Physical AI 경연 1등 수상"
+      "text": "여채언·옥소미, 학부 졸업과제 Physical AI 경연 1등 수상"
     },
     {
       "date": "2026.09",

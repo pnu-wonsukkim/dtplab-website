@@ -1,6 +1,42 @@
 {
   "events": [
     {
+      "id": "ea3695e471fe",
+      "date": "2026.11",
+      "title": "AI대학원 학생주도연구프로젝트 대상 수상",
+      "description": "고은성 대상 수상 축하합니다!",
+      "images": [
+        {
+          "src": "assets/gallery/ea3695e471fe/01.jpg",
+          "thumbnail": "assets/gallery-thumbs/ea3695e471fe/01.jpg",
+          "alt": "AI대학원 학생주도연구프로젝트 대상 수상",
+          "caption": "",
+          "seq": 1
+        },
+        {
+          "src": "assets/gallery/ea3695e471fe/02.jpg",
+          "thumbnail": "assets/gallery-thumbs/ea3695e471fe/02.jpg",
+          "alt": "AI대학원 학생주도연구프로젝트 대상 수상",
+          "caption": "",
+          "seq": 2
+        },
+        {
+          "src": "assets/gallery/ea3695e471fe/03.jpg",
+          "thumbnail": "assets/gallery-thumbs/ea3695e471fe/03.jpg",
+          "alt": "AI대학원 학생주도연구프로젝트 대상 수상",
+          "caption": "",
+          "seq": 3
+        },
+        {
+          "src": "assets/gallery/ea3695e471fe/04.jpg",
+          "thumbnail": "assets/gallery-thumbs/ea3695e471fe/04.jpg",
+          "alt": "AI대학원 학생주도연구프로젝트 대상 수상",
+          "caption": "",
+          "seq": 4
+        }
+      ]
+    },
+    {
       "id": "b6f275fdd95b",
       "date": "2026.11",
       "title": "과기부 남철기 국장 - DTPLab 연구실 방문",
